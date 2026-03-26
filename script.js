@@ -17,7 +17,7 @@ function draw() {
   pg.translate(grSize/2, grSize/2);
   pg.textAlign(LEFT, CENTER);
   pg.textLeading(canvasSize/7.6-20);
-  pg.text("I=F▪△T", -canvasSize/3.5, -canvasSize/5.55, 180);
+  pg.text("I=F▪△T", -canvasSize/3.5, -canvasSize/5.75, 180);
   pg.pop();
 //▲△∆
   let tilesX = 155;

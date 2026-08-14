@@ -1,9 +1,16 @@
 const canvasSize = 500;
 const grSize = canvasSize;
+//function setup() {
+//createCanvas(canvasSize, canvasSize);
+//frameRate(30);
+//pg = createGraphics(grSize, grSize);
+//}
+
 function setup() {
-createCanvas(canvasSize, canvasSize);
-frameRate(30);
-pg = createGraphics(grSize, grSize);
+  let c = createCanvas(canvasSize, canvasSize);
+c.canvas.getContext('2d', { alpha: true });
+  frameRate(30);
+  pg = createGraphics(grSize, grSize);
 }
 
 function draw() {

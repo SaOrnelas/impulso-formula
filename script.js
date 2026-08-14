@@ -7,7 +7,7 @@ pg = createGraphics(grSize, grSize);
 }
 
 function draw() {
-background(255);
+//background(255);
 //pg.clear();
 pg.fill(0);
 pg.clear(); // limpa o buffer pg para transparente [web:560]
